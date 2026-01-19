@@ -1,3 +1,12 @@
+## KAIYUANSHE®: China's Leading Open Source Community Organization
+
+Founded in 2014, KAIYUANSHE® (Open Source Society) is a volunteer-driven organization composed of individuals dedicated to advancing open source. Guided by the principles of "contribution, consensus, and co-governance," KAIYUANSHE® steadfastly maintains its core values of being "vendor-neutral, public-spirited, and non-profit." With a vision to "be rooted in China while contributing globally, making open source a way of life in the new era," and a mission focused on "open source governance, international alignment, community development, and project incubation," the organization aims to co-create a healthy and sustainable open source ecosystem.
+
+As China's leading purely community-driven, neutral, and open organization, KAIYUANSHE® actively collaborates with open source-supporting communities, universities, enterprises, social organizations, and relevant government units. It holds the distinction of being the first Chinese member of the Open Source Initiative (OSI), the global authority on open source licenses. The organization has also been recognized as an "Annual Open Source Community" on the "Open Source Innovation List," jointly selected by the China Association for Science and Technology's Science and Technology Communication Center, China Computer Federation (CCF), China Institute of Communications (CIC), and the Institute of Software at the Chinese Academy of Sciences.
+
+Since 2016, KAIYUANSHE® has continuously organized the China Open Source Conference (COSCon), published the "China Open Source Annual Report," and co-launched initiatives such as the "China Open Source Pioneers List" and "China Open Source Code Power List," generating extensive influence both domestically and internationally. Over the past decade, KAIYUANSHE® has connected tens of thousands of open source enthusiasts, gathered thousands of community members and volunteers, engaged hundreds of speakers from China and abroad, and partnered with hundreds of sponsors, media outlets, and community organizations. With support from all stakeholders, the organization continues to grow and thrive.
+
+
 ## 欢迎来到开源社
 
 开源社（"KAIYUANSHE®"）成立于 2014 年，是由志愿贡献于开源事业的个人成员，依 "贡献、共识、共治" 原则所组成，始终维持 "厂商中立、公益、非营利" 的理念，以 "立足中国、贡献全球，推动开源成为新时代的生活方式" 为愿景，以 "开源治理、国际接轨、社区发展、项目孵化" 为使命，旨在共创健康可持续发展的开源生态体系。
